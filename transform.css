@@ -1,0 +1,97 @@
+.demo{
+    width:200px;
+    height: 200px;
+    background-color: red;
+    transform: translateX(100px);
+    /* transform: translate(100px,-50px); */
+}
+.demo1{
+    width:200px;
+    height: 200px;
+    background-color: red;
+    /* transform: skewX(140deg); */
+    /* transform: skew(45deg,45deg); */
+}
+.demo2{
+    width:200px;
+    height: 200px;
+    background-color: red;
+    transform:scalex(1.1);
+    /* transform:scale(1.1,2); */
+}
+.demo3{
+    width:200px;
+    height: 200px;
+    background-color: red;
+    transform: rotatex(20deg);
+    /* transform: rotatey(40deg);*/
+    /* transform: rotatez(20deg); */
+}
+
+.demo1:hover{
+    transform:scale(1.1);
+}
+
+.parent{
+    transform-style: preserve-3d;
+    perspective: 100px;
+    border:1px solid rgb(1, 1, 1);
+    /* perspective-origin: bottom right; */
+    /* transform-origin: 200px 150px; */
+    height: 300px;
+}
+.child{
+    width:200px;
+    height:200px;
+    background-color: red;
+    color: white;
+    text-align: justify;
+    padding: 10px;
+    transform:rotatey(20deg);
+    /* animation-name: myanima; */
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes myanima{
+    0%{
+        transform: rotateY(0deg);
+    }
+    100%{
+        transform: rotateY(360deg);
+    }
+}
+
+.circle{
+    width:100px;
+    height:100px;
+    background-color: red;
+    border-radius: 50%;
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-duration: infinite;
+}
+
+@keyframes rotate{
+    0%{
+        transform: rotateZ(0deg) translateX(200px);
+    }
+    100%{
+        transform: rotateZ(360deg) translateX(200px);
+    }
+}
+
+.transition{
+    width: 100px;
+    height:100px;
+    background-color: red;
+    transition-property: width;
+    transition-duration: 1s; 
+    transition-timing-function: linear; 
+    transition-delay: 3s;
+}
+
+.transition:hover{
+    width:200px;
+}

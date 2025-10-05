@@ -1,0 +1,47 @@
+/* combinators */
+
+/* .parent h1{
+    color: red;
+} */
+
+/* .parent > h1{
+    color: red;
+} */
+
+/* div + h1{
+    color: red;
+} */
+
+/* div ~ h1{
+    color: red;
+} */
+
+/* pseudo class */
+.p1{
+    width:200px;
+    height:200px;
+    background-color:red;
+}
+/* hover */
+.p1:hover{
+    width:200px;
+    height:200px;
+    background-color:rgb(0, 0, 0);
+    border-radius: 50%;
+}
+/* active */
+.p2:active{
+    background-color: aqua;
+}
+/* focus */
+.p3:focus{
+    background-color: chocolate;
+}
+/* :nth-child */
+.p5 :nth-child(1){
+    color: red;
+}
+/* not function */
+h5:not(.demo){
+    color: red;
+}

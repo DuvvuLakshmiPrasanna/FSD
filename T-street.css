@@ -1,0 +1,207 @@
+.parent{
+    background-color: black;
+    border: 3px solid black;
+    width:900px;
+    height: 400px;
+}
+.child1{
+    background-color:rgb(183, 172, 255);
+    width:900px;
+    height:250px;
+}
+.child2{
+    background-color:orangered;
+    width:50px;
+    height:50px;
+    border-radius: 100%;
+    position: absolute;
+    top:35px;
+    left:800px;
+}
+.child3{
+    background-color:rgb(143, 64, 15);
+    width:40px;
+    height:120px;
+    position:absolute;
+    top:141px;
+    left:80px;
+}
+.child4{
+    background-color:rgb(143, 64, 15);
+    width:40px;
+    height:120px;
+    position:absolute;
+    top:141px;
+    left:200px;
+}
+.child5{
+    background-color:rgb(34, 139, 34);
+    width:45px;
+    height:45px;
+    border-radius:100%;
+    position:absolute;
+    top:115px;
+    left:55px;
+}
+.child6{
+    background-color:rgb(34, 139, 34);
+    width:45px;
+    height:45px;
+    border-radius:100%;
+    position:absolute;
+    top:115px;
+    left:95px;
+}
+.child7{
+    background-color: rgb(34, 139, 34);
+    width:45px;
+    height:45px;
+    border-radius:100%;
+    position:absolute;
+    top:115px;
+    left:175px;
+}
+.child8{
+    background-color:rgb(34, 139, 34);
+    width:45px;
+    height:45px;
+    border-radius:100%;
+    position:absolute;
+    top:115px;
+    left:215px;
+}
+.child9{
+    background-color:rgb(34, 139, 34);
+    width:45px;
+    height:45px;
+    border-radius:100%;
+    position:absolute;
+    top:85px;
+    left:195px;
+}
+.child10{
+    background-color:rgb(34, 139, 34);
+    width:45px;
+    height:45px;
+    border-radius:100%;
+    position:absolute;
+    top:85px;
+    left:75px;
+}
+.child11{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:50px;
+}
+.child12{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:170px;
+}
+.child13{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:290px;
+}
+.child14{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:410px;
+}
+.child15{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:530px;
+}
+.child16{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:650px;
+}
+.child17{
+    background-color:rgb(255, 255, 255);
+    width:70px;
+    height:13px;
+    position:absolute;
+    top:330px;
+    left:770px;
+}
+.car{
+    background-color:rgb(55, 9, 239);
+    width:150px;
+    height:45px;
+    position: relative;
+    border: 1px solid black;
+    border-top-right-radius:10px;
+    border-top-left-radius:10px;
+    top:-45px;
+    left:590px;
+}
+.car1{
+    background-color:rgb(55, 9, 239);
+    width:80px;
+    height:25px;
+    border-bottom: 2px solid rgb(155, 126, 126);
+    position: absolute;
+    border: 1px solid black;
+    border-top-right-radius:10px;
+    border-top-left-radius:10px;
+    top:189px;
+    left:635px;
+}
+.carpart1{
+    background-color:rgb(209, 208, 210);
+    width:35px;
+    height:17px;
+    position: absolute;
+    border-top-left-radius:10px;
+    top:194px;
+    left:639px;
+}
+.carpart2{
+    background-color:rgb(209, 208, 210);
+    width:35px;
+    height:17px;
+    position: absolute;
+    border-top-right-radius:10px;
+    top:194px;
+    left:678px;
+}
+.wheel1{
+    background-color:rgb(0, 0, 0);
+    width:35px;
+    height:35px;
+    border-radius:100%;
+    border: 1px solid rgb(255, 255, 255);
+    position:absolute;
+    top:240px;
+    left:615px;
+}
+.wheel2{
+    background-color:rgb(0, 0, 0);
+    width:35px;
+    height:35px;
+    border-radius:100%;
+    border: 1px solid rgb(255, 255, 255);
+    position:absolute;
+    top:240px;
+    left:700px;
+}

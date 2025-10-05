@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Forms_Page
+        </title>
+    </head>
+    <body>
+        <form>
+            <h1>Application Form</h1><br/>
+            <label>First Name: </label>
+            <input typr="text"/>
+            <label>Last Name: </label>
+            <input typr="text"/><br/>
+            <label>Date of Birth: </label>
+            <input type="date"/>
+            <label>Age</label>
+            <input type="number" min="1" max="120"/><br/>
+            <label>Gender: </label>
+            <select>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            <label>Email Address: </label>
+            <input type="text" placeholder="Enter email addess"/><br/>
+            <label>Positions Available: </label>
+            <input type="radio" name="Positions Available:"/>
+            <label>Junior Developers</label>
+            <input type="radio"name="Positions Available:"/>
+            <label>Mid-level Developer</label>
+            <input type="radio"name="Positions Available:"/>
+            <label>Senior Developer</label>
+            <br/>
+            <label>Programming Languages:</label>
+            <input type="checkbox"/>
+            <label>Java</label>
+            <input type="checkbox"/>
+            <label>JavaScript</label>
+            <input type="checkbox"/>
+            <label>python</label><br/>
+            <label>Password: </label>
+            <input type="password"/>
+            <label>Confirm password</label>
+            <input type="password"/>
+            <br/>
+            <label>Address: </label>
+            <textarea></textarea><br/>
+            <h4>Academics details</h4>
+            <table border="1">
+                <tr>
+                    <th>SSC</th>
+                    <td><input type="number" name="ss_year" placeholder="e.g : 2017"></td>
+                    <td><input type="table"></td>
+                </tr>
+                <tr>
+                    <th>Intermediate</th>
+                    <td><input type="number"></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <th>Engineering</th>
+                    <td><input type="number"></td>
+                    <td><input type="text"></td>
+                </tr>
+            </table>
+            <br/>
+            <label>Web Server: </label>
+            <select name="server">
+                <option disabled>--choose a server--</option>
+                <option>Server1</option>
+                <option>Server2</option>
+            </select>
+            <br/>
+            <label>Please specify your role:</label><br/>
+            <input type="radio" name="Please specify your role: "/>
+            <label>Engineer</label><br/>
+            <input type="radio"name="Please specify your role: "/>
+            <label>Manager</label><br/>
+            <input type="radio"name="Please specify your role: "/>
+            <label>Guest</label><br/>
+
+            <input type="submit"/>
+            <input type="submit" value="Login"/>
+            <input type="reset"/>
+
+        </form>
+    </body>
+</html>

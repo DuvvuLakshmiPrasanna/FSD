@@ -1,0 +1,290 @@
+Code - 1 :  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FlashGalaxy - Learn Beyond the Stars</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unica+One&family=Space+Mono&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Space Mono', monospace;
+      background-color: #0e0e2c;
+      color: #e0e0e0;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      height: 100vh; width: 100vw;
+      background: radial-gradient(ellipse at center, rgba(14,14,44,0.8) 0%, rgba(0,0,0,0.95) 100%), url('https://i.imgur.com/zVb6yNj.jpg');
+      background-size: cover;
+      z-index: -3;
+    }
+
+    .stars, .moon, .rocket {
+      position: fixed;
+      z-index: -2;
+    }
+
+    .stars {
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+    }
+
+    .star {
+      position: absolute;
+      background: white;
+      width: 2px; 
+      height: 2px;
+      border-radius: 50%;
+      animation: twinkle 3s infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    .moon {
+      top: 10vh;
+      left: 75vw;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #ccc, #888);
+      border-radius: 50%;
+      animation: orbit 60s linear infinite;
+    }
+
+    @keyframes orbit {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(10px) rotate(180deg); }
+      100% { transform: translateY(0) rotate(360deg); }
+    }
+
+    .rocket {
+      width: 60px;
+      height: auto;
+      animation: fly 20s linear infinite;
+    }
+
+    @keyframes fly {
+      0% { transform: translate(0, 100vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      50% { transform: translate(50vw, 30vh) rotate(10deg); opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translate(100vw, -20vh) rotate(25deg); opacity: 0; }
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      backdrop-filter: blur(10px);
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    nav .logo {
+      font-family: 'Unica One', cursive;
+      font-size: 2rem;
+      color: #ffde99;
+      letter-spacing: 2px;
+    }
+
+    nav .links a {
+      margin-left: 25px;
+      font-size: 1rem;
+      color: #ffdfbf;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav .links a:hover {
+      color: #ffffff;
+    }
+
+    .dark-btn {
+      padding: 8px 15px;
+      border: 2px solid #ffde99;
+      background: transparent;
+      border-radius: 5px;
+      color: #ffde99;
+      cursor: pointer;
+      margin-left: 20px;
+      transition: 0.3s ease;
+    }
+
+    .dark-btn:hover {
+      background: #ffde99;
+      color: #000;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 30px 50px;
+      animation: fadeIn 2s ease-out;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      color: #ffde99;
+      text-shadow: 2px 2px #222;
+    }
+
+    .hero .subtitle {
+      font-size: 1.3rem;
+      color: #ccc;
+      margin: 20px auto 40px;
+      max-width: 600px;
+      animation: typing 4s steps(40, end) 1;
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 3px solid #ffde99;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    .btn-glow {
+      padding: 12px 28px;
+      background: linear-gradient(45deg, #ffde99, #ffeaa7);
+      border: none;
+      font-size: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(255, 223, 153, 0.6);
+      transition: 0.3s ease;
+    }
+
+    .btn-glow:hover {
+      box-shadow: 0 0 30px rgba(255, 223, 153, 0.9);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      padding: 50px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 20px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+    }
+
+    .card h3 {
+      color: #ffdca8;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #ddd;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(0,0,0,0.5);
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(40px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+  <div class="moon"></div>
+  <img class="rocket" src="https://img.icons8.com/ios-filled/100/ffffff/rocket--v1.png" alt="Rocket">
+
+  <nav>
+    <div class="logo">FlashGalaxy 🌌</div>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#">Flashcards</a>
+      <a href="#">Create</a>
+      <a href="#">Test</a>
+      <a href="#">Progress</a>
+      <button class="dark-btn" onclick="toggleDark()">🌓</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Learn Beyond the Stars</h1>
+    <p class="subtitle">Speak. Recall. Flip. A cosmic way to revise anything — coding, aptitude, or the universe.</p>
+    <button class="btn-glow">Start Your Journey</button>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>🎙 Voice Recall</h3>
+      <p>Speak your answer out loud. If it matches, the card flips. Train your memory actively!</p>
+    </div>
+    <div class="card">
+      <h3>🛠 Custom Decks</h3>
+      <p>Create your own flashcards, organized by topics. Stored locally in your browser.</p>
+    </div>
+    <div class="card">
+      <h3>📈 Track Progress</h3>
+      <p>View stats, streaks, and how well you’re doing per topic. Stay motivated!</p>
+    </div>
+    <div class="card">
+      <h3>🌗 Dark Mode</h3>
+      <p>Eye-friendly night mode designed for late-night cramming under the stars.</p>
+    </div>
+  </section>
+
+  <footer>
+    🚀 FlashGalaxy © 2025 • Made for learners who shoot for the stars.
+  </footer>
+
+  <script>
+    const stars = document.getElementById("stars");
+    for (let i = 0; i < 120; i++) {
+      const star = document.createElement("div");
+      star.classList.add("star");
+      star.style.top = ${Math.random() * 100}vh;
+      star.style.left = ${Math.random() * 100}vw;
+      star.style.animationDuration = ${Math.random() * 3 + 2}s;
+      stars.appendChild(star);
+    }
+
+    function toggleDark() {
+      document.body.classList.toggle("light");
+      if (document.body.classList.contains("light")) {
+        document.body.style.background = "#f7f1e3";
+        document.body.style.color = "#222";
+      } else {
+        document.body.style.background = "#0e0e2c";
+        document.body.style.color = "#e0e0e0";
+      }
+    }
+  </script>
+</body>
+</html>

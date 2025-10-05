@@ -1,0 +1,91 @@
+.parent{
+    width:260px;
+    height:150px;
+    background-color:rgba(22, 42, 61, 0.90);
+    border-radius: 10px;
+}
+.child1{
+    color: rgb(227, 217, 240);
+    position: relative;
+    top:15px;
+    left:15px;
+}
+.child2{
+    color: rgb(239, 229, 252);
+    font-size: small;
+    font-family: 'Courier New', Courier, monospace;
+    position: relative;
+    font-size: small;
+    top:52px;
+    left:12px;
+}
+.child3{
+    color: rgb(234, 226, 246);
+    font-size: 4px;
+    position: relative;
+    top:39px;
+    left:12px;
+}
+.child4{
+    color: rgb(231, 222, 243);
+    font-size: x-small;
+    position: relative;
+    top:30px;
+    left:12px;
+}
+.child5{
+    color: rgb(245, 243, 249);
+    font-size: x-small;
+    position: relative;
+    top:20px;
+    left:12px;
+}
+.child6{
+    height: min-content;
+    position: relative;
+    top:-75px;
+    left:25px;
+    border-radius: 5px;
+}
+.child7{
+    color: rgb(229, 227, 232);
+    font-size: x-small;
+    font-family: 'Courier New', Courier, monospace;
+    position: relative;
+    top:-90px;
+    left:208px;
+}
+.child8{
+    width:30px;
+    height:30px;
+    background-color:rgba(228, 16, 16,0.7);
+    position: relative;
+    top:-80px;
+    left:200px;
+    border-radius: 100%;
+}
+.child9{
+    width:30px;
+    height:30px;
+    background-color:rgba(241, 111, 12,0.7);
+    position: relative;
+    top:-110px;
+    left:215px;
+    border-radius: 100%;
+}
+.child10{
+    color: rgb(245, 243, 249);
+    font-size: xx-small;
+    position: relative;
+    top:-118px;
+    left:202px;
+}
+.child11{
+    position: relative;
+    top:-255px;
+    left:225px;
+    border-radius: 8px;
+    height: 23px;
+    width:23px;
+   
+}

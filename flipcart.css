@@ -1,0 +1,104 @@
+body{
+    background-color: rgb(241, 240, 240);
+}
+.head{
+    width:100%;
+    height:80px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:60px;
+}
+input{
+    border-radius: 5px;
+    border:none;
+    width:500px;
+    height: 40px;
+    background-color: rgb(241, 240, 240);
+    padding-left: 40px;
+}
+.search i{
+    position: relative;
+    left:30px;
+}
+.userlogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:300px;
+    font-size: 25px;
+}
+.userlogo select{
+    border: none;
+    font-size: 20px;
+}
+.cart i{
+    font-size: 22px;
+}
+.cart span {
+    font-size: 18px;
+    font-weight: 800px;
+    font-family: "Montserrat", sans-serif;
+}
+.storee i{
+    font-size: 22px;
+}
+.storee span {
+    font-size: 18px;
+    font-weight: 800px;
+    font-family: "Montserrat", sans-serif;
+}
+.dot i{
+    font-size: 22px;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    gap:15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.box1,.box2,.box3{
+    display: flex;
+    flex-direction: column;
+    width:900px;
+    height:575px;
+    background-color: rgb(129, 122, 122);
+}
+.bmatter{
+    color: black;
+    font-size: 22;
+    font-family: "Roboto", sans-serif;
+    padding-left: 15px;
+    padding-top: 25px;
+}
+.boxone{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    width:430px;
+    height:470px;
+    border: 2px solid black;
+    padding: 10px;
+}
+.b1,.b2,.b3,.b4{
+    display: grid;
+    gap:10px;
+    width:210px;
+    height:230px;
+    border: 2px solid black;
+}
+.bimg1{
+    background-image: url(/flipcart11.webp);
+    width:210px;
+    height: 160px;
+    background-size:210px 180px;
+    background-repeat: no-repeat;
+}
+.bimgM{
+    color: rgb(0, 0, 0);
+}

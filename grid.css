@@ -1,0 +1,59 @@
+/* grid */
+
+.parent{
+    width:100%;
+    height:700px;
+    border: 5px solid black;
+    color: red;
+    font-size: 40px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    /* customized :give nine childs and boarder to it*/
+    /* grid-template-rows: 2fr 1fr 2fr;
+    grid-template-columns: 1fr 2fr 1fr;
+    background-color: aqua; */
+}
+.child{
+    width:100px;
+    height:100px;
+    background-color: blueviolet;
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child1{
+    width:100px;
+    height:100px;
+    background-color: rgb(226, 43, 86);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child2{
+    width:100px;
+    height:100px;
+    background-color: rgb(13, 164, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child3{
+    width:100px;
+    height:100px;
+    background-color: rgb(43, 226, 73);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child4{
+    width:100px;
+    height:100px;
+    background-color: rgb(208, 226, 43);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,72 @@
+*String functions*
+length Property: Returns the number of characters in a string.
+JavaScript
+
+    let text = "Hello";
+    let len = text.length; // len will be 5
+charAt(index): Returns the character at a specified index.
+JavaScript
+
+    let text = "World";
+    let char = text.charAt(1); // char will be 'o'
+indexOf(searchValue, startIndex): Returns the index of the first occurrence of a specified value, or -1 if not found. 
+JavaScript
+
+    let text = "Hello World";
+    let index = text.indexOf("World"); // index will be 6
+lastIndexOf(searchValue, startIndex): Returns the index of the last occurrence of a specified value, or -1 if not found. 
+JavaScript
+
+    let text = "banana";
+    let index = text.lastIndexOf("a"); // index will be 5
+slice(startIndex, endIndex): Extracts a section of a string and returns a new string. The endIndex is exclusive. 
+JavaScript
+
+    let text = "JavaScript";
+    let part = text.slice(0, 4); // part will be "Java"
+substring(startIndex, endIndex): Similar to slice(), but handles negative indices differently and swaps arguments if startIndex is greater than endIndex.
+JavaScript
+
+    let text = "Example";
+    let part = text.substring(1, 4); // part will be "xam"
+toUpperCase(): Converts a string to uppercase.
+JavaScript
+
+    let text = "hello";
+    let upper = text.toUpperCase(); // upper will be "HELLO"
+toLowerCase(): Converts a string to lowercase.
+JavaScript
+
+    let text = "WORLD";
+    let lower = text.toLowerCase(); // lower will be "world"
+trim(): Removes whitespace from both ends of a string.
+JavaScript
+
+    let text = "   trimmed   ";
+    let trimmedText = text.trim(); // trimmedText will be "trimmed"
+replace(searchValue, newValue): Replaces the first occurrence of a specified value with another value. Can also use regular expressions. 
+JavaScript
+
+    let text = "Cat Dog Cat";
+    let newText = text.replace("Cat", "Bird"); // newText will be "Bird Dog Cat"
+replaceAll(searchValue, newValue): Replaces all occurrences of a specified value with another value.
+JavaScript
+
+    let text = "Cat Dog Cat";
+    let newText = text.replaceAll("Cat", "Bird"); // newText will be "Bird Dog Bird"
+split(separator): Divides a string into an array of substrings based on a specified separator.
+JavaScript
+
+    let text = "apple,banana,orange";
+    let fruits = text.split(","); // fruits will be ["apple", "banana", "orange"]
+includes(searchValue, startIndex): Checks if a string contains a specified value and returns a boolean.
+JavaScript
+
+    let text = "Hello World";
+    let contains = text.includes("World"); // contains will be true
+startsWith(searchValue, startIndex): Checks if a string begins with a specified value and returns a boolean.
+JavaScript
+
+    let text = "JavaScript";
+    let starts = text.startsWith("Java"); // starts will be true
+endsWith(searchValue, length): Checks if a string ends with a specified value and returns a boolean.

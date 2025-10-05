@@ -1,0 +1,278 @@
+/* named colors */
+h4{
+    color: blueviolet;
+    background-color: goldenrod;
+}
+h6{
+    color:brown !important;
+}
+/* rgba: (0-255)red,green,blue,alpha(0.0-0.1)*/
+.para{
+    color: rgba(255,0,0,1);
+}
+.para1{
+    color: rgba(255,0,0,0.5);
+}
+.para2{
+    color: rgba(255,0,0,0.3);
+}
+.para3{
+    color: rgba(255,0,0,0.1);
+}
+/* hex:16(000000-black)(ffffff-white)(ff0000-red)(00ff00-green)(0000ff-blue) */
+.p{
+    color: #000000;
+}
+.p1{
+    color: #ffffff;
+}
+.p2{
+    color: #ff0000;
+}
+.p3{
+    color: #00ff00;
+}
+.p4{
+    color: #0000ff;
+}
+/* hsl&hsla:hue(0-360degree),saturation(0-100%),light(0-100%),alpha(0.0-1.0) */
+.pa1{
+    color: hsl(360, 100%, 60%);
+}
+.pa2{
+    color: hsla(360, 100%, 60%,1);
+}
+/* TASK */
+.t1{
+    color: rgba(255, 0, 0, 1);
+}
+.t2{
+    color: rgba(255, 0, 0, 0.8);
+}
+.t3{
+    color: rgba(255, 0, 0, 0.6);
+}
+.t4{
+    color: rgba(255, 0, 0, 0.4);
+}
+.t5{
+    color: rgba(255, 0, 0, 0.2);
+}
+
+.a1{
+    color:rgba(162, 0, 255,1);
+}
+.a2{
+    color:rgba(162, 0, 255,0.8);
+}
+.a3{
+    color:rgba(162, 0, 255,0.6);
+}
+.a4{
+    color:rgba(162, 0, 255,0.4);
+}
+.a5{
+    color:rgba(162, 0, 255,0.2);
+}
+/* text alignment */
+.paragraph{
+     /* text-align: center; 
+    text-align: left;
+    text-align: right;
+    text-align: justify;*/
+    /* 
+    text-align-last: right;
+    text-align-last: left;
+    text-align-last: center;
+    text-align-last: justify; */
+    text-align: justify;
+    /* text-align-last: justify; */
+
+    /* direction:rtl;
+    direction:ltr; */
+}
+
+
+/* text-decoration: */
+/* text-decoration-line(linethrough,underline,overline),text-decoration-color(colorname,hex value,rgb value),text-decoration-style(dashed,solid,dotted,doouble)
+text-decoration-thickness(2px,3px),text-decoration() */
+.decor{
+    text-decoration-line: underline;
+    text-decoration-color: #ff0000;
+    text-decoration-style: dashed;
+    text-decoration-thickness: 2px;
+}
+/* text-decoration: underline #ff0000 dashed 3px */
+
+/* .decor{
+    text-decoration-line: overline;
+}
+.decor{
+    text-decoration-line: line-through;
+} */
+
+/* text transformation */
+.decor{
+    text-transform: uppercase;
+    /* text-transform: lowercase; */
+    /* text-transform: capitalize; */
+}
+
+/* text-spacing */
+.paragraph{
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    line-height: 20px;
+    text-indent: 40px;
+}
+
+/* text-shadow */
+.decor{
+    text-shadow: 1px 2px 1px red;
+}
+
+/* <!-- [W,H]width,height --> */
+.parent{
+    width:200px;
+}
+.child{
+    width:100%;
+}
+
+/* Border */
+.heading{
+    border-width: 2px;
+    border-color: red;
+    border-style: dotted;
+}
+
+.heading1{
+    border-top: 1px;
+    border-top-color: red;
+    border-top-style: solid;
+    border-top-left-radius: 10px;
+
+    border-bottom: 2px;
+    border-bottom-color: green;
+    border-bottom-style: dashed;
+    border-top-right-radius: 10px;
+
+
+    border-left: 2px;
+    border-left-color:blue;
+    border-left-style: dotted;
+    border-bottom-left-radius: 10px;
+
+
+    border-right: 3px;
+    border-right-color: orange;
+    border-right-style: groove;
+    border-bottom-right-radius: 10px;
+
+}
+
+/* percentage example */
+.parent{
+    width: 200px;
+    height: 100px;
+    border:5px solid red;
+}
+.child{
+    width:calc(10%-10px);
+    height:50%;
+    border:5px solid green;
+}
+
+/* TASK */
+.parent1{
+    width: 200px;
+    height: 100px;
+    border-top-width: 1px;
+    border-top-color: red;
+    border-top-style: solid;
+    border-top-left-radius: 0%;
+
+    border-bottom-width: 1px;
+    border-bottom-color: green;
+    border-bottom-style: dashed;
+    border-top-right-radius: 0%;
+
+
+    border-left-width: 2px;
+    border-left-color:blue;
+    border-left-style: dotted;
+    border-bottom-left-radius: 35%;
+
+
+    border-right-width: 2px;
+    border-right-color: orange;
+    border-right-style: groove;
+    border-bottom-right-radius: 35%;
+
+}
+.child1{
+    /* width:50%;
+    height:50%; */
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    /* border:5px solid green; */
+}
+
+/* background */
+.mydiv{
+    height:400px;
+    width:400px;
+    border:2px solid red;
+    /* background-color: pink; */
+    background-image: url("https://blogs.perficient.com/files/EpOqfO6d_400x400.png");
+}
+.mydiv1{
+    height:600px;
+    width:600px;
+    border:2px solid red;
+    /* background-color: pink; */
+    background-image: url("https://blogs.perficient.com/files/EpOqfO6d_400x400.png");
+    /* default:repeat */
+    background-repeat: repeat-y;
+    /* to fit in box; */
+    /* background-size: 100% 100%; */
+    /* background-size: cover; */
+    /* background-size: contain; --good(no content will miss*/
+}
+.mydiv2{
+    height:600px;
+    width:600px;
+    border:2px solid red;
+    /* background-color: pink; */
+    background-repeat: no-repeat;
+    background-image: url("https://blogs.perficient.com/files/EpOqfO6d_400x400.png");
+    background-position: center left;
+}
+.mydiv3{
+    height:400px;
+    width:400px;
+    border:2px solid red;
+    font-size: 50px;
+    padding-top: 20px;
+    padding-left: 10px;
+    /* padding:xpx; */
+    /* padding:xpx ypx; */
+    /* padding:3px 5px 6px 7px; */
+}
+/* margin */
+.mydiv4{
+    height:400px;
+    width:400px;
+    border:2px solid red;
+    margin-top: 20px;
+    /* margin:10px;
+    margin: 10px 3px ;
+    margin:10px 4px 6px 8px; */
+}
+.boxmodel{
+    height:100px;
+    width:100px;
+    border:3px solid red;
+    padding: 40px;
+    margin: 30px;
+}

@@ -1,0 +1,77 @@
+<!-- <html>
+    <head>
+        <title>MyPage</title>
+
+        <script>
+            function fun(event){
+                console.log(event.target.value);
+            }
+            function run(Gender){
+                console.log(Gender,"selected");
+            }
+        </script>
+    </head>
+    <body>
+        <h1>Resume</h1><br>
+        <label>Name: </label>
+        <input type="text" onclick="fun(event)" placeholder="Enter your name" /><br>
+        <label>Gender: </label>
+            <input type="radio" name="Gender:" onclick="run(Male)"/>
+            <label>Male</label>
+            <input type="radio"name="Gender:" onclick="run(Female)"/>
+            <label>Female</label>
+            <input type="radio"name="Gender:" onclick="run(other)"/>
+            <label>Other</label>
+            <br/>
+    </body>
+</html> -->
+
+<!-- <html>
+    <head>
+        <title>Action,Action Trigger</title>
+        <script>
+            function fun(){
+                console.log("HI");
+            }
+        </script>
+    </head>
+    <body>
+        <button onmousemove="fun()">Click Here</button>
+    </body>
+</html> -->
+
+
+<!-- <html>
+    <head>
+        <title> DOM Retrieval </title>
+    </head>
+    <body> 
+        <p></p>
+        <div class="parent"> Class </div>
+        <div class="child"> Class </div>
+        <div id="p1"> Id </div>
+        <div id="p2"> Id </div>
+        <script>
+            console.log(document.getElementsByTagName("p"));
+            console.log(document.getElementsByClassName("parent"));
+            console.log(document.getElementById("p1"));
+            console.log(typeof(document.getElementById("p1")));
+        </script>
+    </body>
+</html> -->
+
+<html>
+    <head>
+        <title>Mypage</title>
+    </head>
+    <body>
+        <div class="box" style="width: 300px; height: 300px; background-color: red;"></div>
+        <button>left</button><br>
+        <button>right</button><br>
+        <button>bottom</button><br>
+        <button>up</button><br>
+        <script>
+            doucument.getElementsByTagName("div")[0].style.backgroundColor = "blue";
+        </script>
+    </body>
+</html>

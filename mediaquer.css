@@ -1,0 +1,11 @@
+.media{
+    width:100px;
+    height: 100px;
+    background-color: blue;
+}
+
+@media (min-width: 500px) and (max-width:600px){
+    .media{
+        background-color: red;
+    }
+}

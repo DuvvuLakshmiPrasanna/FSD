@@ -1,0 +1,98 @@
+.demo{
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    animation-name: myanimation;
+    animation-duration: 2s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-direction: alternate-reverse;
+    /* animation: myanimation 3s ease-in 1s infinite alternate; */
+    /* animation-delay: 3s; */
+    position: relative;
+}
+ .demo1{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(255, 7, 7);
+    animation-name: myanimation1;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in;
+    position: relative;
+} 
+
+.demo2{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(6, 241, 108);
+    animation-name: myanimation2;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+    position: relative;
+}
+
+.demo3{
+    width: 150px;
+    height: 150px;
+    background-color: rgb(6, 241, 108);
+    animation-name: myanimation3;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    position: relative;
+} 
+
+@keyframes myanimation{
+    from{
+        background-color: black;
+        left:0px;
+        border-radius: 20px;
+    }
+    to{
+        background-color: red;
+        left:400px;
+        border-radius: 100%;
+    }
+}
+
+@keyframes myanimation1{
+    from{
+        left:0px;
+    }
+    to{
+        left:400px;
+    }
+}
+
+@keyframes myanimation2{
+    0%{
+        background-color: black;
+    }
+    20%{
+        background-color: rgb(142, 140, 145);
+    }
+    60%{
+        background-color: red;
+    }
+    100%{
+        background-color: rgb(244, 240, 12);
+    }
+}
+
+@keyframes myanimation3{
+    0%{
+        left:0px;
+    }
+    40%{
+        left:50px;
+    }
+    60%{
+        left:150px;
+    }
+    100%{
+        left:500px;
+    }
+}
+

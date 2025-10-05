@@ -1,0 +1,77 @@
+/* linearGradient */
+.first{
+    width:100px;
+    height:100px;
+    /* background-image: linear-gradient(to top ,red,black); */
+    /* both sides at a time */
+    background: linear-gradient(to bottom,red,green,transparent),linear-gradient(to right,white,yellow);
+}
+.second{
+    width:100px;
+    height:100px;
+    background-image: linear-gradient(to bottom left ,red,black);
+}
+
+/* radialGradient */
+.third{
+    width:100px;
+    height:100px;
+    background-image: radial-gradient(red,black);
+}
+.fourth{
+    width:100px;
+    height:100px;
+    background-image: radial-gradient(red,black 30%,yellow 60%);
+}
+/* repeating */
+.five{
+    width:100px;
+    height:100px;
+    background-image: repeating-radial-gradient(red 5%,blue 10%,green 15%);
+}
+
+/* conic gradient */
+.six{
+    width:100px;
+    height:100px;
+    background-image: conic-gradient(red,black,green,yellow);
+}
+.seven{
+    width:100px;
+    height:100px;
+    background-image: conic-gradient(at 50% 50%, red,black,green,yellow);
+    border-radius: 100%;
+}
+.one{
+    width:100px;
+    height:100px;
+    border:4px solid black;
+    box-shadow: 50px 10px black;
+}
+.two{
+    position:relative;
+    top:150px;
+    width:100px;
+    height:100px;
+    box-shadow: 5px 10px 5px 4px rgb(11, 2, 2);
+}
+.three{
+    position:relative;
+    top:150px;
+    width:100px;
+    height:100px;
+    box-shadow: 0px 0px 25px 5px rgb(30, 3, 3);
+    border-radius: 10px;
+}
+.shine{
+    position: relative;
+    top:150px;
+    width:500px;
+    height:350px;
+    font-size:60px;
+    color:rgb(247,271,19);
+    text-shadow: 0px 0px 5px white;
+}
+/* body{
+    background-color: black;
+} */

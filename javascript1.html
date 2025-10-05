@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>Mypage</title>
+        <style>
+        .box{
+            width: 300px;
+            height: 300px;
+            background-color: red;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+        <button class="left">left</button><br>
+        <button class="right">right</button><br>
+        <button class="bottom">bottom</button><br>
+        <button class="up">up</button><br>
+
+        <script>
+            document.getElementsByClassName("left")[0].style="backgroundColor = blue";
+            document.getElementsByClassName("right")[0].style="backgroundColor = green";
+            document.getElementsByClassName("bottom")[0].style="backgroundColor = pink";
+            document.getElementsByClassName("up")[0].style="backgroundColor = yellow";
+        </script>
+    </body>
+</html>
